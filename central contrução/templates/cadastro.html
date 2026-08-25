@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="/static/cadastro.css">
+    <link rel="icon" href="/static/img/logo-C.C.jpg" type="image/x-icon">
+    <title>Cadastro - Central Construção</title>
+</head>
+<body>
+    <form action="/cadastro" method="post">
+        <div class="container">
+            <i class="fa-solid fa-circle-user"></i>
+            <h2>Cadastro de Usuário</h2>
+            <p>Preencha os campos abaixo para criar sua conta.</p>
+            <label for="name">Nome:</label>
+            <input type="text" id="name" name="name" required placeholder="Digite seu nome">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required placeholder="Digite seu email">
+            <label for="username">CPF:</label>
+            <input type="text" id="username" name="username" required placeholder="Digite seu CPF">
+            <label for="password">Senha:</label>
+            <input type="password" id="password" name="password" required placeholder="Digite sua senha">
+            <label for="confirm_password">Confirmar Senha:</label>
+            <input type="password" id="confirm_password" name="confirm_password" required placeholder="Confirme sua senha">
+            <button type="submit">Cadastrar</button>
+        </div>
+</body>
+</html>
